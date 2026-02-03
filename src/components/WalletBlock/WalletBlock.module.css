@@ -1,0 +1,250 @@
+.card {
+  width: 639px;
+  height: 236px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 10px;
+}
+
+.walletInfo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.walletIcon {
+  width: 40px;
+  height: 40px;
+  border-radius: 80px;
+  background: linear-gradient(135deg, #f97316 0%, #ea580c 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  flex-shrink: 0;
+}
+
+.walletMeta {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.walletName {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.editButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: none;
+  color: #9ca3af;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.editButton:hover {
+  color: #6b7280;
+}
+
+.joinedDate {
+  font-size: 11px;
+  color: #6b7280;
+}
+
+.portfolioSection {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 30px;
+}
+
+.divider {
+  width: 1px;
+  height: 24px;
+  background-color: #e5e7eb;
+}
+
+.portfolioRow {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+  flex-direction: column;
+}
+
+.portfolioLabel {
+  font-size: 11px;
+  color: #6b7280;
+}
+.valueBlock {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.portfolioValue {
+  font-family: Euclid Circular A;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: -2%;
+  text-align: center;
+  vertical-align: middle;
+
+  color: #111827;
+}
+
+.balanceSection {
+  margin-bottom: 8px;
+  flex-shrink: 0;
+}
+
+.balanceAmount {
+  display: flex;
+  align-items: baseline;
+  margin-bottom: 3px;
+}
+
+.currencySymbol {
+  font-size: 24px;
+  font-weight: 700;
+  color: #111827;
+  line-height: 1;
+}
+
+.balanceNumber {
+  display: flex;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 40px;
+  line-height: 100%;
+  letter-spacing: -2%;
+  text-align: center;
+  vertical-align: middle;
+  align-items: baseline;
+  margin-bottom: 3px;
+}
+
+.dailyChange {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 12px;
+}
+
+.changePositive {
+  color: #10b981;
+  font-weight: 500;
+}
+
+.changeNegative {
+  color: #dc2626;
+  font-weight: 500;
+}
+
+.changeArrow {
+  color: #10b981;
+  font-size: 9px;
+}
+
+.changeArrowDown {
+  color: #dc2626;
+  font-size: 9px;
+}
+
+.changePercent {
+  color: #10b981;
+  font-weight: 500;
+}
+
+.changeLabel {
+  color: #6b7280;
+  font-weight: 500;
+  margin-left: 2px;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+  margin-top: auto;
+}
+
+.modalOverlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+}
+
+.editModal {
+  background: white;
+  border-radius: 20px;
+  padding: 24px;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+}
+
+.modalTitle {
+  font-size: 20px;
+  font-weight: 600;
+  color: #111827;
+  margin: 0 0 20px 0;
+}
+
+.nameInput {
+  width: 100%;
+  padding: 14px 16px;
+  border: 2px solid #e5e7eb;
+  border-radius: 12px;
+  font-size: 16px;
+  font-family: "Euclid Circular A", sans-serif;
+  font-weight: 500;
+  transition: all 0.2s ease;
+  background: white;
+  color: #111827;
+  margin-bottom: 20px;
+  box-sizing: border-box;
+}
+
+.nameInput:focus {
+  outline: none;
+  border-color: #f97316;
+  box-shadow: 0 0 0 4px rgba(249, 115, 22, 0.1);
+}
+
+.nameInput::placeholder {
+  color: #9ca3af;
+  font-weight: 400;
+}
+
+.modalActions {
+  display: flex;
+  gap: 12px;
+}
+
+.modalActions > * {
+  flex: 1;
+}

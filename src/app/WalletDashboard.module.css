@@ -1,0 +1,12 @@
+.dashboard {
+  display: grid;
+  grid-template-columns: 639px 639px;
+  gap: 20px;
+  width: fit-content;
+}
+
+@media (max-width: 1400px) {
+  .dashboard {
+    grid-template-columns: 639px;
+  }
+}

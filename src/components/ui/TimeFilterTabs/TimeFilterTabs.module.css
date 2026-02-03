@@ -1,0 +1,45 @@
+.container {
+  display: flex;
+  gap: 3px;
+  border-radius: 10px;
+  padding: 3px;
+}
+
+.tab {
+  position: relative;
+  padding: 6px 10px;
+  border: none;
+  background: transparent;
+  color: #6b7280;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  border-radius: 7px;
+  transition: color 0.2s ease;
+}
+
+.tab:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.tab:hover:not(:disabled) {
+  color: #374151;
+}
+
+.tab.active {
+  color: #dc2626;
+}
+
+.activeBackground {
+  position: absolute;
+  inset: 0;
+  background: #ff51001a;
+  border-radius: 70px;
+  z-index: 0;
+}
+
+.label {
+  position: relative;
+  z-index: 1;
+}

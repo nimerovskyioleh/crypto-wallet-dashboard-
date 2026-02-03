@@ -1,0 +1,74 @@
+.container {
+  width: 100%;
+}
+
+.header {
+  margin-bottom: 12px;
+}
+
+.valueContainer {
+  display: flex;
+  align-items: baseline;
+  margin-bottom: 4px;
+}
+
+.valuePrefix {
+  font-size: 28px;
+  font-weight: 700;
+  color: #111827;
+}
+
+.value {
+  font-size: 28px;
+  font-weight: 700;
+  color: #111827;
+}
+
+.valueSuffix {
+  font-size: 18px;
+  font-weight: 600;
+  color: #6b7280;
+  margin-left: 4px;
+}
+
+.dateLabel {
+  font-size: 12px;
+  color: #9ca3af;
+  margin-bottom: 4px;
+}
+
+.ethBalance {
+  font-size: 13px;
+  color: #6b7280;
+  font-family: "SF Mono", "Menlo", "Monaco", monospace;
+}
+
+.chartContainer {
+  width: 100%;
+}
+
+.tooltip {
+  background: rgba(17, 24, 39, 0.95);
+  border-radius: 8px;
+  padding: 10px 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.tooltipDate {
+  font-size: 11px;
+  color: #9ca3af;
+  margin-bottom: 4px;
+}
+
+.tooltipValue {
+  font-size: 14px;
+  font-weight: 600;
+  color: white;
+}
+
+.tooltipEth {
+  font-size: 11px;
+  color: #9ca3af;
+  margin-top: 2px;
+  font-family: "SF Mono", "Menlo", "Monaco", monospace;
+}

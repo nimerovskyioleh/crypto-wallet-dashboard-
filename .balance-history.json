@@ -1,0 +1,64 @@
+{
+  "0x310db0df9e8f3e3dd142b9c6eaa9b74c8f13f9f0": [
+    {
+      "timestamp": 1770037095512,
+      "balanceEth": 0.062381189028599,
+      "type": "before"
+    },
+    {
+      "timestamp": 1770037095513,
+      "balanceEth": 0.060360044772354,
+      "type": "after"
+    },
+    {
+      "timestamp": 1770037117297,
+      "balanceEth": 0.060360044772354,
+      "type": "before"
+    },
+    {
+      "timestamp": 1770037117298,
+      "balanceEth": 0.060760044772354,
+      "type": "after"
+    },
+    {
+      "timestamp": 1770037237489,
+      "balanceEth": 0.060760044772354,
+      "type": "before"
+    },
+    {
+      "timestamp": 1770037237490,
+      "balanceEth": 0.040737867332132,
+      "type": "after"
+    },
+    {
+      "timestamp": 1770045134346,
+      "balanceEth": 0.040737867332132,
+      "type": "before"
+    },
+    {
+      "timestamp": 1770045134347,
+      "balanceEth": 0.041137867332132,
+      "type": "after"
+    },
+    {
+      "timestamp": 1770045374345,
+      "balanceEth": 0.041137867332132,
+      "type": "before"
+    },
+    {
+      "timestamp": 1770045374346,
+      "balanceEth": 0.042137867332132,
+      "type": "after"
+    },
+    {
+      "timestamp": 1770047377525,
+      "balanceEth": 0.042137867332132,
+      "type": "before"
+    },
+    {
+      "timestamp": 1770047377526,
+      "balanceEth": 0.043137867332132,
+      "type": "after"
+    }
+  ]
+}
